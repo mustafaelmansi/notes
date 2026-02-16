@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beautiful Notes App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background-image: radial-gradient(circle at 20% 50%, rgba(120, 119, 198, 0.3), transparent 50%),
+                              radial-gradient(circle at 80% 20%, rgba(255, 119, 198, 0.3), transparent 50%),
+                              radial-gradient(circle at 40% 80%, rgba(120, 219, 255, 0.3), transparent 50%);
+        }
+    </style>
+</head>
+<body class="min-h-screen p-4 font-sans">
+    <!-- Header -->
+    <header class="flex justify-between items-center mb-8 max-w-4xl mx-auto bg-white/80 backdrop-blur-md p-4 rounded-xl shadow-lg border border-white/20">
+        <h1 id="MyNotesText" class="text-4xl font-bold text-indigo-700 tracking-wide">📝 My Notes</h1>
+        <button  class="Logout bg-red-500 text-white px-5 py-2 rounded-full hover:bg-red-600 hover:scale-105 transition-all duration-300 font-semibold shadow-lg">🚪 Logout</button>
+    </header>
+    
+    <div class="max-w-4xl mx-auto bg-white/90 backdrop-blur-md p-8 rounded-2xl shadow-2xl border border-white/30">
+        <!-- Show My Notes Button -->
+        <div class="mb-8 text-center">
+            <button onclick="getUserNotes()" id="mynotes" class="bg-gradient-to-r from-green-400 to-green-600 text-white px-8 py-3 rounded-full hover:from-green-500 hover:to-green-700 hover:scale-105 transition-all duration-300 font-semibold shadow-xl">📋 Show My Notes</button>
+        </div>
+        
+        <!-- Add Note Form -->
+        <div class="mb-8 bg-gradient-to-r from-indigo-50 to-purple-50 p-6 rounded-xl shadow-inner border border-indigo-100">
+            <h2 class="text-xl font-semibold text-gray-800 mb-4">Add a New Note</h2>
+            <input id="NoteTitle" type="text" placeholder="Note Title" class="w-full p-4 border-2 border-indigo-200 rounded-lg focus:outline-none focus:ring-4 focus:ring-indigo-300 focus:border-indigo-400 mb-4 text-gray-700 bg-white shadow-sm">
+            <textarea id="NoteContent" placeholder="Note Content" rows="4" class="w-full p-4 border-2 border-indigo-200 rounded-lg focus:outline-none focus:ring-4 focus:ring-indigo-300 focus:border-indigo-400 mb-4 text-gray-700 bg-white shadow-sm resize-none"></textarea>
+            <button  class="AddNote  w-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white p-4 rounded-lg hover:from-indigo-600 hover:to-purple-700 hover:scale-105 transition-all duration-300 font-semibold shadow-lg">➕ Add Note</button>
+            <button  class="updateBtn  hidden w-full bg-gradient-to-r from-indigo-500 to-red-600 text-white p-4 rounded-lg hover:from-indigo-600 hover:to-purple-700 hover:scale-105 transition-all duration-300 font-semibold shadow-lg"> update Note</button>
+
+        </div>
+        
+        <!-- Notes List -->
+        <div id="notesList" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 p-6">
+    </div>
+        <button id="showmore" class="bg-green-500 text-white px-5 py-2 rounded-full hover:bg-green-600 hover:scale-105 transition-all duration-300 font-semibold shadow-lg">🚪 showmore</button>
+        <button  class="getagain hidden bg-green-500 text-white px-5 py-2 rounded-full hover:bg-green-600 hover:scale-105 transition-all duration-300 font-semibold shadow-lg">🚪 show all notes</button>
+    </div>
+   
+    <script  src="script/getallnotes.js"></script>
+    <script src="script/crudnotes.js"></script>
+</body>
+</html>

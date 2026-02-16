@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../dist/output.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 min-h-screen">
+    <div class="min-h-screen flex">
+        <!-- Left Panel - Form -->
+        <div class="w-full lg:w-1/2 flex items-center justify-center p-8 lg:p-12 bg-white">
+            <div class="w-full max-w-md">
+                <!-- Header -->
+                <div class="mb-10">
+                    <h1 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-2">Get Started Now</h1>
+                </div>
+
+                <!-- Form -->
+                <form class="space-y-5">
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-900 mb-2">
+                            Email address
+                        </label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            placeholder="Enter your email"
+                            class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent transition-all placeholder:text-gray-400"
+                        />
+                    </div>  
+                    <span id="emailError" class="text-red-600 "></span>                  
+                    <!-- Password Field -->
+                    <div>
+                        <label for="password" class="block text-sm font-medium text-gray-900 mb-2">
+                            Password
+                        </label>
+                        <input 
+                            type="password" 
+                            id="password" 
+                            placeholder="Enter your password"
+                            class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent transition-all placeholder:text-gray-400"
+                        />
+                    </div>
+                    <span id="passwordError" class="text-red-600 "></span>
+                    <!-- Signin Button -->
+                    <button 
+                    id="signIn"
+                        type="button" 
+                        class=" w-full bg-blue-700 hover:bg-blue-500 text-white font-semibold py-3.5 rounded-lg transition-all duration-200 shadow-sm hover:shadow-md"
+                    >
+                        Signin
+                        <p id="mssgeror" class="text-xl text-red-500"></p>
+                    </button>
+                    <!-- Sign In Link -->
+                    <div class="text-center pt-4">
+                        <p class="text-sm text-gray-700">
+                            I don't have an account 
+                            <a href="signup.html" class="text-blue-600 hover:underline font-medium ml-1">Sign up</a>
+                        </p>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Right Panel - Image -->
+        <div class="hidden lg:block lg:w-1/2 relative overflow-hidden bg-gradient-to-br from-gray-100 to-gray-200">
+            <!-- Monstera Leaf Background -->
+            <div class="absolute inset-0 flex items-center justify-center">
+                <svg viewBox="0 0 800 800" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Top Leaf -->
+                    <g transform="translate(400, 150) rotate(-15)">
+                        <ellipse cx="0" cy="0" rx="200" ry="180" fill="#2d5016" opacity="0.9"/>
+                        <!-- Leaf Cuts -->
+                        <ellipse cx="-80" cy="-40" rx="30" ry="60" fill="#f5f5f0"/>
+                        <ellipse cx="-40" cy="20" rx="25" ry="50" fill="#f5f5f0"/>
+                        <ellipse cx="0" cy="60" rx="30" ry="55" fill="#f5f5f0"/>
+                        <ellipse cx="40" cy="20" rx="25" ry="50" fill="#f5f5f0"/>
+                        <ellipse cx="80" cy="-40" rx="30" ry="60" fill="#f5f5f0"/>
+                        <!-- Highlight -->
+                        <ellipse cx="-60" cy="-60" rx="100" ry="80" fill="#4a7c2a" opacity="0.3"/>
+                    </g>
+                    
+                    <!-- Stem -->
+                    <line x1="400" y1="300" x2="400" y2="550" stroke="#5a8c3a" stroke-width="18" opacity="0.9"/>
+                    
+                    <!-- Bottom Left Leaf -->
+                    <g transform="translate(280, 550) rotate(25)">
+                        <ellipse cx="0" cy="0" rx="180" ry="160" fill="#3d6b20" opacity="0.85"/>
+                        <!-- Leaf Cuts -->
+                        <ellipse cx="-70" cy="-30" rx="25" ry="50" fill="#f5f5f0"/>
+                        <ellipse cx="-35" cy="15" rx="20" ry="45" fill="#f5f5f0"/>
+                        <ellipse cx="0" cy="50" rx="25" ry="50" fill="#f5f5f0"/>
+                        <ellipse cx="35" cy="15" rx="20" ry="45" fill="#f5f5f0"/>
+                        <ellipse cx="70" cy="-30" rx="25" ry="50" fill="#f5f5f0"/>
+                        <!-- Highlight -->
+                        <ellipse cx="-50" cy="-50" rx="90" ry="70" fill="#5a8c3a" opacity="0.25"/>
+                    </g>
+                    
+                    <!-- Bottom Right Leaf -->
+                    <g transform="translate(520, 580) rotate(-35)">
+                        <ellipse cx="0" cy="0" rx="190" ry="170" fill="#2d5016" opacity="0.9"/>
+                        <!-- Leaf Cuts -->
+                        <ellipse cx="-75" cy="-35" rx="28" ry="55" fill="#f5f5f0"/>
+                        <ellipse cx="-38" cy="18" rx="23" ry="48" fill="#f5f5f0"/>
+                        <ellipse cx="0" cy="55" rx="28" ry="53" fill="#f5f5f0"/>
+                        <ellipse cx="38" cy="18" rx="23" ry="48" fill="#f5f5f0"/>
+                        <ellipse cx="75" cy="-35" rx="28" ry="55" fill="#f5f5f0"/>
+                        <!-- Highlight -->
+                        <ellipse cx="-55" cy="-55" rx="95" ry="75" fill="#4a7c2a" opacity="0.3"/>
+                    </g>
+                </svg>
+            </div>
+            
+            <!-- You can replace the SVG with an actual image by uncommenting below and adding your image -->
+            <!-- <img src="monstera-leaves.jpg" alt="Monstera leaves" class="w-full h-full object-cover"> -->
+        </div>
+    </div>
+
+    <script src="script/signIn.js"></script>
+</body>
+</html>
